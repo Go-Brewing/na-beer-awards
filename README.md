@@ -11,6 +11,8 @@ The official results are published as PDFs, images or script-loaded search pages
 
 Browse it as a page: https://gobrewing.com/pages/non-alcoholic-beer-awards
 
+Also on Hugging Face: https://huggingface.co/datasets/jchura/na-beer-awards
+
 ## Files
 
 - `medals.csv` and `medals.json`: one row per medal.
